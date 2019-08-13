@@ -31,6 +31,6 @@ Now you're ready to grab the source. Note at some point, you're going to be aske
 * Once complete, you're ready to work!
 
 # Unty Hub
-Unity Hub may not find the new project. So select the ADD button in Unity Hub and navigate to the folder of the new cloned repo to add it.
+Unity Hub may not find the new project. If this is the case, select the *ADD* button in Unity Hub and navigate to the folder of the new cloned repo to add it.
 
 That's it! You should now be setup to open the project in all its glory.
