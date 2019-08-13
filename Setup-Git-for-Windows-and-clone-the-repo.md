@@ -27,7 +27,7 @@ Now you're ready to grab the source. Note at some point, you're going to be aske
   * Alternatively, type `CMD` in the address bar
   * Alternatively open a command or powershell window and use `cd <directory>`
 * Use the following command to make a local clone of the repository;
-** `git clone <url>`
+  * `git clone <url>`
 * Once complete, you're ready to work!
 
 # Unty Hub
