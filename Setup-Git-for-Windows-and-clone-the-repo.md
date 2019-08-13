@@ -23,7 +23,7 @@ Now you're ready to grab the source. Note at some point, you're going to be aske
 * Find the **Clone or Download** button and open it.
 * Copy the clone url in the window that appears.
 * Open a command window to the directory you created for storing git projects
-* * Navigate to the folder you created to store your git projects, hold shift and right click inside the folder and select **Open Command window here** (or **Open Powershell window here**
+ * Navigate to the folder you created to store your git projects, hold shift and right click inside the folder and select **Open Command window here** (or **Open Powershell window here**
 ** Alternatively, type `CMD` in the address bar
 ** Alternatively open a command or powershell window and use `cd <directory>`
 * Use the following command to make a local clone of the repository;
