@@ -17,6 +17,12 @@ Run the installer and select the following options:
 # Environment
 Create a folder to store your git projects in one place. This is the recommended workflow, to keep things organized.
 
+Now ensure Git LFS is installed:
+* Open a command window in the directory where your project will be.
+* Run the command `git lfs install`
+
+You should see an initialized message that indicates success.
+
 # Get the repo onto your machine!
 Now you're ready to grab the source. Note at some point, you're going to be asked for your git credentials. That should be straight forward and expected.
 * Navigate to the code tab for this project (or any Github project!). 
